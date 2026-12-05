@@ -1,6 +1,7 @@
 import { Info, Moon, Sun, Trash2 } from "lucide-react";
+import { Link } from "react-router-dom";
 
-export default function SettingsPanel({ settings, onClearHistory, t }) {
+export default function SettingsPanel({ settings, onClearHistory, onClose, t }) {
   const { theme, setTheme, saveHistory, setSaveHistory, language, setLanguage } = settings;
 
   return (
@@ -32,10 +33,10 @@ export default function SettingsPanel({ settings, onClearHistory, t }) {
       <button className="setting-action" onClick={onClearHistory}>
         <Trash2 size={17} /><span>{t.settings.clearHistory}</span>
       </button>
-      <div className="about-card">
+      <Link to="/about" className="about-card" onClick={onClose}>
         <Info size={17} />
-        <div><strong>{t.settings.about}</strong><p>{t.settings.aboutCopy}<br />{t.settings.version}</p></div>
-      </div>
+        <div><strong>{t.settings.about}</strong><p>{t.settings.aboutCopy}<br />{t.settings.version}</p><small>{t.home.aboutLink}</small></div>
+      </Link>
       <p className="panel-footnote">{t.settings.footnote}</p>
     </div>
   );

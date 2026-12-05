@@ -3,6 +3,7 @@ import { Check, Copy, ExternalLink, ShieldAlert } from "lucide-react";
 import RiskBadge from "./RiskBadge.jsx";
 import ScoreGauge from "./ScoreGauge.jsx";
 import { getLocalizedAnalysis } from "../i18n.js";
+import ResultActions from "./ResultActions.jsx";
 
 const dateLocales = { en: "en-US", ta: "ta-LK", si: "si-LK" };
 
@@ -59,7 +60,12 @@ export default function ResultCard({ scan, language, t }) {
       <section className="result-section reasons-section">
         <h2>{t.result.reasons}</h2>
         <ul className="reason-list">
-          {analysis.reasons.map((reason) => <li key={reason}><span className="reason-dot" />{reason}</li>)}
+          {analysis.reasons.map((reason, index) => (
+            <li key={typeof reason === "string" ? reason : `${reason.code}-${index}`}>
+              <span className="reason-dot" />
+              {typeof reason === "string" ? reason : reason.text}
+            </li>
+          ))}
         </ul>
       </section>
       <section className="result-section sources-section">
@@ -80,6 +86,7 @@ export default function ResultCard({ scan, language, t }) {
           <span>{t.result.warning}</span>
         </div>
       ) : null}
+      <ResultActions scan={scan} language={language} t={t} />
       <p className="scanned-time">{t.result.scanned} {new Date(scan.scannedAt).toLocaleString(dateLocales[language] ?? "en-US")}</p>
     </article>
   );

@@ -1,0 +1,192 @@
+[
+  {
+    "code": "urgency_deadline",
+    "name": {
+      "en": "Urgency or deadline",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["urgent", "immediately", "within 24 hours", "act now", "deadline", "expire today"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 12,
+    "explanation": {
+      "en": "The message pressures you to act quickly.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "prize_lottery",
+    "name": {
+      "en": "Prize or lottery claim",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["you won", "winner", "lottery", "prize", "claim your reward", "selected to win"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 18,
+    "explanation": {
+      "en": "The message promises a prize or lottery reward.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "credential_request",
+    "name": {
+      "en": "Request for sensitive information",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["OTP", "PIN", "password", "card details", "CVV", "one-time password", "bank details"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 24,
+    "explanation": {
+      "en": "The message asks for credentials or financial details.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "account_legal_threat",
+    "name": {
+      "en": "Account or legal threat",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["account will be closed", "account suspended", "legal action", "court notice", "police will arrest"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 20,
+    "explanation": {
+      "en": "The message threatens account closure or legal consequences.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "delivery_fee",
+    "name": {
+      "en": "Delivery or payment fee",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["delivery fee", "customs fee", "pay shipping", "parcel held", "redelivery fee", "small payment"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 18,
+    "explanation": {
+      "en": "The message asks for payment to release or deliver an item.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "job_abroad",
+    "name": {
+      "en": "Overseas job offer",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["job abroad", "overseas job", "work visa", "foreign employment", "guaranteed job overseas", "placement fee"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 18,
+    "explanation": {
+      "en": "The message promotes an overseas job or asks for a placement fee.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "bank_impersonation",
+    "name": {
+      "en": "Possible bank impersonation",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["bank security team", "bank account", "commercial bank", "sampath bank", "hnb", "boc", "people's bank", "dfcc"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 12,
+    "explanation": {
+      "en": "The message refers to a bank or bank security team; verify it through the bank's official channel.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "mobile_operator_impersonation",
+    "name": {
+      "en": "Possible mobile operator impersonation",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["dialog", "mobitel", "hutch", "airtel", "reload bonus", "data package"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 12,
+    "explanation": {
+      "en": "The message refers to a mobile operator or offer; check it in the operator's official app or site.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "courier_impersonation",
+    "name": {
+      "en": "Possible courier impersonation",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["courier", "sri lanka post", "parcel delivery", "dhl", "fedex"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 12,
+    "explanation": {
+      "en": "The message refers to a courier or parcel; verify delivery details independently.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  },
+  {
+    "code": "government_payment_impersonation",
+    "name": {
+      "en": "Possible government payment impersonation",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    },
+    "keywords": {
+      "en": ["government payment", "govpay", "tax refund", "revenue department", "government grant", "official payment portal"],
+      "si": ["TODO: native speaker review"],
+      "ta": ["TODO: native speaker review"]
+    },
+    "points": 16,
+    "explanation": {
+      "en": "The message refers to a government payment or portal; confirm it through an official government website.",
+      "si": "TODO: native speaker review",
+      "ta": "TODO: native speaker review"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "reason_codes": ["brand_mismatch"],
+    "text": "Placeholder example: the domain contains a brand name outside its official domain; verify the destination independently."
+  },
+  {
+    "reason_codes": ["blocklist_exact_url"],
+    "text": "Placeholder example: the exact URL matched a configured phishing list; avoid opening it."
+  }
+]

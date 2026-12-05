@@ -1,0 +1,27 @@
+{
+  "reasons": {
+    "blocklist_exact_url": "TODO: native speaker review — Exact URL appears on the Phishing.Database blocklist.",
+    "blocklist_domain": "TODO: native speaker review — Domain appears on the Phishing.Database blocklist.",
+    "ip_address": "TODO: native speaker review — The host is a raw IP address rather than a domain name.",
+    "insecure_protocol": "TODO: native speaker review — The URL uses HTTP instead of HTTPS.",
+    "at_symbol": "TODO: native speaker review — The URL contains @, which can obscure its destination host.",
+    "punycode_domain": "TODO: native speaker review — The domain contains a punycode label.",
+    "many_subdomains": "TODO: native speaker review — The domain has more than three subdomains ({count}).",
+    "many_hyphens": "TODO: native speaker review — The domain contains many hyphens ({count}).",
+    "risky_tld": "TODO: native speaker review — The domain uses the higher-risk .{tld} ending.",
+    "brand_mismatch": "TODO: native speaker review — The domain uses the {brand} name outside its official domain.",
+    "pressure_words": "TODO: native speaker review — The URL uses pressure-related wording: {words}.",
+    "ml_phishing_probability": "TODO: native speaker review — The URL-feature model estimates a {percentage}% phishing probability.",
+    "trusted_domain": "TODO: native speaker review — Domain appears on the trusted-sites list.",
+    "not_listed": "TODO: native speaker review — This link was not found in the available phishing or trusted-site datasets.",
+    "confirmed_community_reports": "TODO: native speaker review — {count} community reports were confirmed, adding {points} risk points."
+  },
+  "explanations": {
+    "blocklisted": "TODO: native speaker review — This URL or its domain appears in the phishing blocklist. Avoid opening it.",
+    "dangerous": "TODO: native speaker review — Several URL warning signs were detected. Avoid opening the link or entering personal information.",
+    "suspicious": "TODO: native speaker review — Some URL warning signs were detected. Verify the destination before continuing.",
+    "safe": "TODO: native speaker review — The domain appears on the trusted-sites list and no strong warning signs were detected. This is not a guarantee of safety.",
+    "trusted_warning": "TODO: native speaker review — The domain appears on the trusted-sites list, but URL warning signs were detected. Verify it before continuing.",
+    "unknown": "TODO: native speaker review — This link was not found in the available phishing or trusted-site datasets. Its safety is unknown; it might be safe or unsafe."
+  }
+}

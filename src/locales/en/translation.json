@@ -1,0 +1,151 @@
+{
+  "pageTitle": "PhishGuard — Know before you click",
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "main": "Main navigation",
+    "openMenu": "Open settings and menu",
+    "closeSettings": "Close settings",
+    "menuTitle": "Menu & settings",
+    "settingsPanel": "Settings panel",
+    "language": "Language"
+  },
+  "settings": {
+    "preferences": "PREFERENCES",
+    "appearance": "Appearance",
+    "darkTheme": "Dark theme",
+    "lightTheme": "Light theme",
+    "toggleTheme": "Toggle light theme",
+    "scanHistory": "Scan history",
+    "savedOnDevice": "Saved on this device",
+    "notSaved": "Not being saved",
+    "toggleHistory": "Toggle saving scan history",
+    "clearHistory": "Clear scan history",
+    "about": "About PhishGuard",
+    "aboutCopy": "Clear answers for safer clicks.",
+    "version": "Version 1.0.0 · Demo experience",
+    "footnote": "Your scans stay private and are stored only in this browser."
+  },
+  "app": {
+    "clearConfirmation": "Clear all saved scan history from this device? This can’t be undone.",
+    "scanError": "Couldn’t complete the scan. Check the backend and try again.",
+    "modelUnavailable": "The scanning model is missing. Restore or train the model, then restart the backend."
+  },
+  "home": {
+    "kicker": "YOUR EVERYDAY LINK CHECKER",
+    "headingFirst": "Pause before",
+    "headingSecond": "you click.",
+    "copy": "The internet moves fast. Check a link first and know what you’re walking into.",
+    "featuresAria": "How PhishGuard helps",
+    "featuresLabel": "SMARTER LINK CHECKS",
+    "featureCount": "01 — 03",
+    "features": [
+      [
+        "URL pattern analysis",
+        "Checks link structure for common warning signs."
+      ],
+      [
+        "Clear explanations",
+        "See which URL features stood out in the result."
+      ],
+      [
+        "Your scan history",
+        "Revisit recent checks whenever you need."
+      ]
+    ],
+    "progress": "Analyzing the link’s structure…",
+    "privacy": "Private by design",
+    "privacyNote": "We don’t open it. If configured, Google Safe Browsing receives the full URL.",
+    "historyOff": "History saving is off. Your results won’t be added to history.",
+    "footer": "Stay curious. Click carefully."
+  },
+  "search": {
+    "label": "Link to scan",
+    "placeholder": "Paste a link to check...",
+    "scanning": "Checking",
+    "scan": "Scan link",
+    "invalid": "Enter a valid website address, like example.com.",
+    "empty": "Paste a link to get started.",
+    "hint": "We never open the link you submit."
+  },
+  "result": {
+    "missingTitle": "No scan to show",
+    "missingCopy": "Start by checking a link and your result will appear here.",
+    "scanLink": "Scan a link",
+    "back": "Scan another link",
+    "complete": "SCAN COMPLETE",
+    "found": "Here’s what we found",
+    "copiedLink": "Link copied",
+    "copyFailedLabel": "Could not copy link",
+    "copyLabel": "Copy scanned link",
+    "copied": "Copied",
+    "copyFailed": "Copy failed",
+    "copy": "Copy",
+    "assessment": "Our assessment",
+    "assessmentNote": "This checks URL patterns only. It does not verify brand ownership, domain reputation, or the live website. A low score does not mean a site is safe.",
+    "reasons": "What informed this result",
+    "sources": "Analysis source",
+    "urlModel": "PhishGuard URL model",
+    "safeBrowsing": "Google Safe Browsing",
+    "modelComplete": "Model result",
+    "reputationMatch": "Listed as unsafe",
+    "reputationChecked": "No match in Google's lists",
+    "reputationNotConfigured": "Not configured",
+    "reputationUnavailable": "Check unavailable",
+    "flagged": "Warning signs detected",
+    "clear": "No clear warning signs",
+    "warning": "Do not open this link if it is marked Suspicious or Dangerous.",
+    "scanned": "Scanned"
+  },
+  "analysis": {
+    "explanations": {
+      "safe": "The model found few URL patterns associated with phishing. This is an automated result and does not guarantee that the site is safe.",
+      "suspicious": "The model found some URL patterns that can be associated with phishing. Verify the sender and destination before sharing information.",
+      "dangerous": "The model found several URL patterns associated with phishing. Avoid opening the link or entering personal information.",
+      "googleMatch": "Google Safe Browsing lists this URL as unsafe. Avoid opening it or entering personal information."
+    },
+    "reasons": {
+      "googleMatch": "Google Safe Browsing found this URL on an unsafe-site list.",
+      "ipAddress": "The link uses an IP address instead of a domain name.",
+      "insecureProtocol": "The link does not use HTTPS.",
+      "keywords": "The URL includes terms commonly used on account or sign-in pages.",
+      "longUrl": "The URL is unusually long.",
+      "subdomains": "The domain has several subdomains.",
+      "noNotableSignals": "No unusual URL features stood out."
+    }
+  },
+  "risk": {
+    "safe": "Low URL signal",
+    "suspicious": "Suspicious",
+    "dangerous": "Dangerous",
+    "unknown": "Unknown"
+  },
+  "score": {
+    "title": "Model risk score",
+    "aria": "Model risk score",
+    "low": "Low risk",
+    "high": "High risk"
+  },
+  "history": {
+    "eyebrow": "YOUR RECENT CHECKS",
+    "title": "Scan history",
+    "subtitle": "A little peace of mind, whenever you need it.",
+    "clear": "Clear history",
+    "savingOff": "History saving is off. Turn it back on in settings to keep future scan results.",
+    "emptyTitle": "No scans yet",
+    "emptyCopy": "Links you check will show up here, so you can find them again later.",
+    "firstLink": "Check your first link",
+    "searchLabel": "Search scanned links",
+    "searchPlaceholder": "Search scanned links...",
+    "riskLabel": "Filter by risk",
+    "allRisks": "All risks",
+    "columns": [
+      "SCANNED LINK",
+      "RISK",
+      "SCORE",
+      "DATE"
+    ],
+    "noMatches": "No matching scans",
+    "tryAgain": "Try a different search or risk filter."
+  }
+}

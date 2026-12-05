@@ -1,0 +1,150 @@
+{
+  "nav": {
+    "message": "TODO: native speaker review — Message Check",
+    "dashboard": "TODO: native speaker review — Dashboard",
+    "learn": "TODO: native speaker review — Learn"
+  },
+  "home": {
+    "aboutLink": "TODO: native speaker review — How PhishGuard works",
+    "qrTitle": "TODO: native speaker review — Scan a QR code",
+    "qrCopy": "TODO: native speaker review — Choose an image containing a QR code.",
+    "qrChoose": "TODO: native speaker review — Choose QR image",
+    "qrNoCode": "TODO: native speaker review — No QR code was found in that image.",
+    "qrInvalid": "TODO: native speaker review — The selected image could not be read.",
+    "qrType": "TODO: native speaker review — Choose a PNG, JPEG, or WebP image."
+  },
+  "message": {
+    "eyebrow": "TODO: native speaker review",
+    "title": "TODO: native speaker review — Check a message",
+    "copy": "TODO: native speaker review — Paste an email, SMS, or chat message.",
+    "label": "TODO: native speaker review — Message to analyze",
+    "placeholder": "TODO: native speaker review — Paste the message here...",
+    "privacyOn": "TODO: native speaker review — Messages are analyzed, not stored on the server. A redacted copy is kept only in this browser when history is on.",
+    "privacyOff": "TODO: native speaker review — Messages are not stored on the server or saved to local history.",
+    "submit": "TODO: native speaker review — Check message",
+    "scanning": "TODO: native speaker review — Checking message",
+    "empty": "TODO: native speaker review — Paste a message first.",
+    "tooLong": "TODO: native speaker review — Message is too long.",
+    "error": "TODO: native speaker review — Could not check the message.",
+    "back": "TODO: native speaker review — Check another message",
+    "assessmentNote": "TODO: native speaker review",
+    "highlightedTitle": "TODO: native speaker review — Message with detected phrases",
+    "highlightedHelp": "TODO: native speaker review — Highlighted text matched a configured scam-pattern rule.",
+    "patternsTitle": "TODO: native speaker review — Detected scam patterns",
+    "noPatterns": "TODO: native speaker review — No configured scam phrases matched. This does not prove safety.",
+    "linksTitle": "TODO: native speaker review — Links found in the message",
+    "noLinks": "TODO: native speaker review — No links were found.",
+    "linkError": "TODO: native speaker review — This link could not be checked."
+  },
+  "qr": {
+    "decoding": "TODO: native speaker review — Reading QR image..."
+  },
+  "dashboard": {
+    "title": "TODO: native speaker review — Scan dashboard",
+    "copy": "TODO: native speaker review — Anonymous totals only; URLs and message text are not stored in these statistics.",
+    "totalScans": "TODO: native speaker review — Total scans",
+    "threatsFound": "TODO: native speaker review — Suspicious or dangerous scans",
+    "riskBreakdown": "TODO: native speaker review — Risk-level breakdown",
+    "topScamTypes": "TODO: native speaker review — Top scam patterns",
+    "scansPerDay": "TODO: native speaker review — Scans per day · last 7 days",
+    "scamOfWeek": "TODO: native speaker review — Scam pattern of the week",
+    "empty": "TODO: native speaker review — No scan statistics yet.",
+    "count": "TODO: native speaker review — scans",
+    "loading": "TODO: native speaker review — Loading dashboard...",
+    "error": "TODO: native speaker review — Dashboard statistics could not be loaded."
+  },
+  "learn": {
+    "title": "TODO: native speaker review — Learn to spot phishing",
+    "copy": "TODO: native speaker review — Practical habits for recognizing suspicious messages.",
+    "tipsTitle": "TODO: native speaker review — Quick tips",
+    "tips": [
+      ["TODO: native speaker review", "TODO: native speaker review"],
+      ["TODO: native speaker review", "TODO: native speaker review"],
+      ["TODO: native speaker review", "TODO: native speaker review"],
+      ["TODO: native speaker review", "TODO: native speaker review"]
+    ],
+    "clickedTitle": "TODO: native speaker review — If you already clicked",
+    "clickedSteps": [
+      "TODO: native speaker review",
+      "TODO: native speaker review",
+      "TODO: native speaker review",
+      "TODO: native speaker review"
+    ],
+    "quizTitle": "TODO: native speaker review — Can you spot the phish?",
+    "quizSubmit": "TODO: native speaker review — Check answer",
+    "quizNext": "TODO: native speaker review — Next question",
+    "quizRestart": "TODO: native speaker review — Try the quiz again",
+    "quizCorrect": "TODO: native speaker review",
+    "quizIncorrect": "TODO: native speaker review",
+    "quizComplete": "TODO: native speaker review",
+    "quizScore": "TODO: native speaker review — You got {{score}} out of {{total}} correct.",
+    "questions": [
+      {"prompt": "TODO: native speaker review", "options": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"], "answer": 2, "explanation": "TODO: native speaker review"},
+      {"prompt": "TODO: native speaker review", "options": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"], "answer": 1, "explanation": "TODO: native speaker review"},
+      {"prompt": "TODO: native speaker review", "options": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"], "answer": 1, "explanation": "TODO: native speaker review"},
+      {"prompt": "TODO: native speaker review", "options": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"], "answer": 0, "explanation": "TODO: native speaker review"},
+      {"prompt": "TODO: native speaker review", "options": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"], "answer": 1, "explanation": "TODO: native speaker review"}
+    ]
+  },
+  "about": {
+    "title": "TODO: native speaker review — About PhishGuard",
+    "howTitle": "TODO: native speaker review — How it works",
+    "howCopy": "TODO: native speaker review",
+    "dataTitle": "TODO: native speaker review — Data sources",
+    "dataSources": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"],
+    "limitsTitle": "TODO: native speaker review — Limitations",
+    "limitations": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"],
+    "adminLink": "TODO: native speaker review — Review community reports"
+  },
+  "actions": {
+    "checklistTitle": "TODO: native speaker review — What to do next",
+    "checklists": {
+      "safe": ["TODO: native speaker review"],
+      "suspicious": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"],
+      "dangerous": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"],
+      "unknown": ["TODO: native speaker review", "TODO: native speaker review", "TODO: native speaker review"]
+    },
+    "share": "TODO: native speaker review — Share warning",
+    "shareText": "TODO: native speaker review — PhishGuard checked this link ({{risk}}, score {{score}}/100): {{url}}",
+    "shareMessageText": "TODO: native speaker review — PhishGuard checked a message ({{risk}}, score {{score}}/100). Verify independently.",
+    "copied": "TODO: native speaker review — Warning copied",
+    "copyFailed": "TODO: native speaker review — Could not copy the warning.",
+    "safePreview": "TODO: native speaker review — Safe preview · plain text only",
+    "domain": "TODO: native speaker review — Domain",
+    "path": "TODO: native speaker review — Path",
+    "download": "TODO: native speaker review — Download report as image",
+    "downloadError": "TODO: native speaker review — The report image could not be created.",
+    "report": "TODO: native speaker review — Report this link/message",
+    "reportTitle": "TODO: native speaker review — Report a link",
+    "category": "TODO: native speaker review — Category",
+    "categories": {"phishing": "TODO: native speaker review", "impersonation": "TODO: native speaker review", "payment_scam": "TODO: native speaker review", "credential_theft": "TODO: native speaker review", "other": "TODO: native speaker review"},
+    "note": "TODO: native speaker review — Optional note",
+    "notePlaceholder": "TODO: native speaker review — Do not include personal or account information.",
+    "sendReport": "TODO: native speaker review — Send report",
+    "reportSent": "TODO: native speaker review — Report submitted for review.",
+    "reportError": "TODO: native speaker review — Report could not be submitted.",
+    "community": "TODO: native speaker review — community-reported",
+    "reportCount": "TODO: native speaker review — {{count}} community reports",
+    "noLinkToReport": "TODO: native speaker review — No link is available to report."
+  },
+  "admin": {
+    "title": "TODO: native speaker review — Community report review",
+    "copy": "TODO: native speaker review — Confirmed reports add 10 points each, capped at 100.",
+    "password": "TODO: native speaker review — Admin password",
+    "passwordPlaceholder": "TODO: native speaker review — Enter server password",
+    "login": "TODO: native speaker review — Load reports",
+    "loginError": "TODO: native speaker review — Could not authenticate or load reports.",
+    "noReports": "TODO: native speaker review — There are no reports in this queue.",
+    "pending": "TODO: native speaker review — Pending",
+    "confirmed": "TODO: native speaker review — Confirmed",
+    "rejected": "TODO: native speaker review — Rejected",
+    "confirm": "TODO: native speaker review — Confirm",
+    "reject": "TODO: native speaker review — Reject",
+    "reviewError": "TODO: native speaker review — The report could not be updated.",
+    "noteLabel": "TODO: native speaker review — Reporter note",
+    "dateLabel": "TODO: native speaker review — Reported"
+  },
+  "history": {
+    "messageScan": "TODO: native speaker review — Message"
+  }
+}

@@ -17,7 +17,7 @@ export default function History({ history, onClearHistory, saveHistory, language
       {!saveHistory ? (
         <div className="history-off-notice">{t.history.savingOff}</div>
       ) : null}
-      {hasHistory ? <HistoryTable history={history} language={language} t={t.history} /> : (
+      {hasHistory ? <HistoryTable history={history} language={language} risk={t.risk} t={t.history} /> : (
         <section className="history-empty">
           <div className="empty-icon"><Shield size={25} /></div>
           <h2>{t.history.emptyTitle}</h2>

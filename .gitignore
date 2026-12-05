@@ -6,3 +6,4 @@ __pycache__/
 *.py[cod]
 backend/*.sqlite3
 .DS_Store
+/merge this/

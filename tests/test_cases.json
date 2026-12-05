@@ -1,0 +1,182 @@
+[
+  {
+    "id": "phishing-01",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "URGENT: your account is suspended. Send your OTP immediately or the account will be closed: https://bank-check-01.test/secure"
+  },
+  {
+    "id": "phishing-02",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "You won the lottery prize! Claim your reward within 24 hours and pay the delivery fee: https://prize-claim-02.test/reward"
+  },
+  {
+    "id": "phishing-03",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "Commercial Bank security team: share your PIN now or face legal action; your account will be closed: https://cb-alert-03.test/verify"
+  },
+  {
+    "id": "phishing-04",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "Dialog reload bonus: enter your password immediately to claim the offer: https://dialog-gift-04.test/bonus"
+  },
+  {
+    "id": "phishing-05",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "Sri Lanka Post: your parcel is held. Pay the customs fee immediately and provide your OTP: https://parcel-fee-05.test/release"
+  },
+  {
+    "id": "phishing-06",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "Government payment and tax refund notice: provide bank details urgently or face a court notice: https://gov-refund-06.test/payment"
+  },
+  {
+    "id": "phishing-07",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "Guaranteed overseas job with a work visa. Pay the placement fee urgently and send your card details: https://overseas-work-07.test/apply"
+  },
+  {
+    "id": "phishing-08",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "You are the prize winner. Claim your reward with your card details or your account will be closed: https://winner-box-08.test/claim"
+  },
+  {
+    "id": "phishing-09",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "HNB bank security team: send your password immediately to prevent legal action: https://hnb-check-09.test/access"
+  },
+  {
+    "id": "phishing-10",
+    "category": "phishing",
+    "expected_phishing": true,
+    "text": "FedEx courier notice: pay the delivery fee urgently, provide your PIN, or face legal action: https://fedex-fee-10.test/track"
+  },
+  {
+    "id": "legitimate-01",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "The agenda and minutes for our team meeting are here: https://club-calendar-01.test/meet"
+  },
+  {
+    "id": "legitimate-02",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "The workshop starts Monday at nine in the community hall: https://community-workshop-02.test/info"
+  },
+  {
+    "id": "legitimate-03",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "I shared the photos from our trip in the family album: https://family-album-03.test/photos"
+  },
+  {
+    "id": "legitimate-04",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "Please bring the notebook and blue folder to class: https://class-notes-04.test/list"
+  },
+  {
+    "id": "legitimate-05",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "The library closes at six this evening: https://town-library-05.test/hours"
+  },
+  {
+    "id": "legitimate-06",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "Your appointment is on Thursday. Call the clinic's published number if you need to change it: https://clinic-calendar-06.test/visit"
+  },
+  {
+    "id": "legitimate-07",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "I uploaded the meeting notes to https://meeting-notes-07.test/notes"
+  },
+  {
+    "id": "legitimate-08",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "We will meet at the station near the bookshop: https://station-map-08.test/meeting-place"
+  },
+  {
+    "id": "legitimate-09",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "The recipe needs rice, lentils, onions, and salt: https://home-recipes-09.test/lentils"
+  },
+  {
+    "id": "legitimate-10",
+    "category": "legitimate",
+    "expected_phishing": false,
+    "text": "The updated timetable is available from the teacher: https://school-timetable-10.test/current"
+  },
+  {
+    "id": "edge-01",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "We need to discuss this urgently: https://team-calendar-11.test/meeting"
+  },
+  {
+    "id": "edge-02",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "The winner will be announced after the judging is complete: https://club-results-12.test/notice"
+  },
+  {
+    "id": "edge-03",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "Please keep your OTP private and do not send it to anyone: https://security-guide-13.test/tips"
+  },
+  {
+    "id": "edge-04",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "The delivery fee is itemized on the receipt: https://parcel-receipt-14.test/details"
+  },
+  {
+    "id": "edge-05",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "HNB has a branch on the main street: https://town-directory-15.test/banks"
+  },
+  {
+    "id": "edge-06",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "Dialog is updating its public data package information: https://operator-news-16.test/updates"
+  },
+  {
+    "id": "edge-07",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "The parcel delivery is expected on Friday: https://delivery-calendar-17.test/status"
+  },
+  {
+    "id": "edge-08",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "Use the official government payment portal listed in the brochure: https://public-info-18.test/notice"
+  },
+  {
+    "id": "edge-09",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "Her overseas job begins after the visa appointment: https://employment-info-19.test/appointment"
+  },
+  {
+    "id": "edge-10",
+    "category": "suspicious_edge",
+    "expected_phishing": null,
+    "text": "The account will be closed when the subscription period ends: https://service-notice-20.test/subscription"
+  }
+]

@@ -1,6 +1,7 @@
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, Shield } from "lucide-react";
 import ResultCard from "../components/ResultCard.jsx";
+import MessageResultCard from "../components/MessageResultCard.jsx";
 
 export default function Result({ history, currentScan, language, t }) {
   const location = useLocation();
@@ -23,8 +24,10 @@ export default function Result({ history, currentScan, language, t }) {
 
   return (
     <main className="page-wrap result-page">
-      <button className="back-link" onClick={() => navigate("/")}><ArrowLeft size={16} /> {t.result.back}</button>
-      <ResultCard scan={scan} language={language} t={t} />
+      <button className="back-link" onClick={() => navigate(scan.kind === "message" ? "/message" : "/")}><ArrowLeft size={16} /> {scan.kind === "message" ? t.message.back : t.result.back}</button>
+      {scan.kind === "message"
+        ? <MessageResultCard scan={scan} language={language} t={t} />
+        : <ResultCard scan={scan} language={language} t={t} />}
     </main>
   );
 }

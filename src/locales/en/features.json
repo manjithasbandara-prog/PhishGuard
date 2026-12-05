@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "message": "Message Check",
+    "dashboard": "Dashboard",
+    "learn": "Learn"
+  },
+  "home": {
+    "aboutLink": "How PhishGuard works",
+    "qrTitle": "Scan a QR code",
+    "qrCopy": "Choose an image containing a QR code. The link is decoded in your browser and checked normally.",
+    "qrChoose": "Choose QR image",
+    "qrNoCode": "No QR code was found in that image.",
+    "qrInvalid": "The selected image could not be read.",
+    "qrType": "Choose a PNG, JPEG, or WebP image."
+  },
+  "message": {
+    "eyebrow": "MESSAGE CHECK",
+    "title": "Check a message",
+    "copy": "Paste an email, SMS, or chat message to check its links and common scam signals.",
+    "label": "Message to analyze",
+    "placeholder": "Paste the message here...",
+    "privacyOn": "Messages are analyzed, not stored on the server. Save History is on, so a redacted copy will be kept only in this browser.",
+    "privacyOff": "Messages are analyzed, not stored on the server or saved to local history.",
+    "submit": "Check message",
+    "scanning": "Checking message",
+    "empty": "Paste a message first.",
+    "tooLong": "Messages must be 20,000 characters or fewer.",
+    "error": "Could not check the message. Check the backend and try again.",
+    "back": "Check another message",
+    "assessmentNote": "Message patterns and extracted links are automated signals, not proof. Verify independently before acting.",
+    "highlightedTitle": "Message with detected phrases",
+    "highlightedHelp": "Highlighted text matched a configured scam-pattern rule.",
+    "patternsTitle": "Detected scam patterns",
+    "noPatterns": "No configured scam phrases matched. This does not prove a message is safe.",
+    "linksTitle": "Links found in the message",
+    "noLinks": "No links were found in this message.",
+    "linkError": "This link could not be checked."
+  },
+  "qr": {
+    "decoding": "Reading QR image..."
+  },
+  "dashboard": {
+    "title": "Scan dashboard",
+    "copy": "Anonymous totals only. PhishGuard does not store scanned URLs or message text in these statistics.",
+    "totalScans": "Total scans",
+    "threatsFound": "Suspicious or dangerous scans",
+    "riskBreakdown": "Risk-level breakdown",
+    "topScamTypes": "Top scam patterns",
+    "scansPerDay": "Scans per day · last 7 days",
+    "scamOfWeek": "Scam pattern of the week",
+    "empty": "No scan statistics yet.",
+    "count": "scans",
+    "loading": "Loading dashboard...",
+    "error": "Dashboard statistics could not be loaded."
+  },
+  "learn": {
+    "title": "Learn to spot phishing",
+    "copy": "A few practical habits can make suspicious messages easier to recognize.",
+    "tipsTitle": "Quick tips",
+    "tips": [
+      ["Check the sender", "Look closely at the full address or number, not just the display name."],
+      ["Verify links independently", "Open the official app or type the known website address yourself."],
+      ["Protect verification codes", "Never share an OTP, PIN, password, or card security code in response to a message."],
+      ["Pause under pressure", "Urgency, threats, prizes, and unexpected fees are reasons to verify through another channel."]
+    ],
+    "clickedTitle": "If you already clicked",
+    "clickedSteps": [
+      "Close the page. Do not enter more information or approve a prompt.",
+      "If you entered a password or PIN, change it using the official app or website.",
+      "Contact your bank or service provider through its official phone number if financial details were shared.",
+      "Tell the relevant organization and watch for unusual account activity."
+    ],
+    "quizTitle": "Can you spot the phish?",
+    "quizSubmit": "Check answer",
+    "quizNext": "Next question",
+    "quizRestart": "Try the quiz again",
+    "quizCorrect": "That is the safer choice.",
+    "quizIncorrect": "Review the explanation and verify independently.",
+    "quizComplete": "Quiz complete",
+    "quizScore": "You got {{score}} out of {{total}} correct.",
+    "questions": [
+      {
+        "prompt": "A text says your account will close today unless you share your OTP. What should you do?",
+        "options": ["Reply with the OTP", "Open the link quickly", "Contact the organization through its official channel"],
+        "answer": 2,
+        "explanation": "A legitimate organization should not ask you to disclose an OTP through an unsolicited message."
+      },
+      {
+        "prompt": "A message says you won a prize but asks for a small delivery fee. What is the safest next step?",
+        "options": ["Pay the fee to claim it", "Verify the offer using an official source", "Forward it to friends"],
+        "answer": 1,
+        "explanation": "Unexpected prizes and fees are common pressure tactics. Verify before paying or sharing details."
+      },
+      {
+        "prompt": "A link looks similar to your bank's name but has an unfamiliar domain. What should you do?",
+        "options": ["Use the link because the logo looks familiar", "Use the bank's official app or type its address yourself", "Enter only your username"],
+        "answer": 1,
+        "explanation": "A familiar brand name or logo does not prove that a domain is official."
+      },
+      {
+        "prompt": "A courier message asks you to pay a fee to release a parcel you did not expect. What should you do?",
+        "options": ["Check tracking in the courier's official app or website", "Pay immediately", "Send your card details by reply"],
+        "answer": 0,
+        "explanation": "Verify delivery status independently. Do not use unexpected payment links."
+      },
+      {
+        "prompt": "A message has no obvious warning signs. Does that prove its link is safe?",
+        "options": ["Yes, no warning signs means safe", "No, unknown does not mean safe", "Yes, if it uses HTTPS"],
+        "answer": 1,
+        "explanation": "Automated checks have limits. Unknown results do not guarantee safety, and HTTPS alone does not establish trust."
+      }
+    ]
+  },
+  "about": {
+    "title": "About PhishGuard",
+    "howTitle": "How it works",
+    "howCopy": "PhishGuard checks URL structure, a local demonstration blocklist and safe-domain list, and a URL-feature model. Message checks also compare text against editable scam-pattern rules. It does not open submitted links.",
+    "dataTitle": "Data sources",
+    "dataSources": [
+      "Local demonstration phishing and trusted-domain lists.",
+      "The included URL-feature model and editable scam-pattern rules.",
+      "Optional reputation-provider integration is not configured in this demo."
+    ],
+    "limitsTitle": "Limitations",
+    "limitations": [
+      "Unknown does not mean safe.",
+      "A safe-looking URL or message can still be malicious; results are automated signals, not a guarantee.",
+      "Sinhala and Tamil scam-pattern keywords are placeholders awaiting native-speaker review.",
+      "Community reports are unverified until reviewed by an administrator."
+    ],
+    "adminLink": "Review community reports"
+  },
+  "actions": {
+    "checklistTitle": "What to do next",
+    "checklists": {
+      "safe": ["Still verify the sender and destination before sharing sensitive information."],
+      "suspicious": ["Do not follow the link yet.", "Verify the request using the organization's official app or contact details.", "Do not share passwords, OTPs, PINs, or payment details."],
+      "dangerous": ["Do not open the link or enter information.", "If you already shared details, contact the relevant provider through an official channel.", "Change exposed credentials using the official website or app."],
+      "unknown": ["Treat this result as inconclusive.", "Verify the sender and destination independently.", "Do not enter sensitive information unless you confirm the site is legitimate."]
+    },
+    "share": "Share warning",
+    "shareText": "PhishGuard checked this link ({{risk}}, score {{score}}/100). Verify it independently before opening: {{url}}",
+    "shareMessageText": "PhishGuard checked a message ({{risk}}, score {{score}}/100). Verify its sender and links independently before acting.",
+    "copied": "Warning copied",
+    "copyFailed": "Could not copy the warning.",
+    "safePreview": "Safe preview · plain text only",
+    "domain": "Domain",
+    "path": "Path",
+    "download": "Download report as image",
+    "downloadError": "The report image could not be created.",
+    "report": "Report this link/message",
+    "reportTitle": "Report a link",
+    "category": "Category",
+    "categories": {
+      "phishing": "Phishing",
+      "impersonation": "Impersonation",
+      "payment_scam": "Payment scam",
+      "credential_theft": "Credential theft",
+      "other": "Other"
+    },
+    "note": "Optional note",
+    "notePlaceholder": "Do not include personal or account information.",
+    "sendReport": "Send report",
+    "reportSent": "Report submitted for review.",
+    "reportError": "Report could not be submitted. Try again later.",
+    "community": "community-reported",
+    "reportCount": "{{count}} community reports",
+    "noLinkToReport": "No link is available to report."
+  },
+  "admin": {
+    "title": "Community report review",
+    "copy": "Review reports before deciding whether they are confirmed. Confirmed reports add 10 points each, capped at 100.",
+    "password": "Admin password",
+    "passwordPlaceholder": "Enter the password from the server .env file",
+    "login": "Load reports",
+    "loginError": "Could not authenticate or load reports.",
+    "noReports": "There are no reports in this queue.",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "rejected": "Rejected",
+    "confirm": "Confirm",
+    "reject": "Reject",
+    "reviewError": "The report could not be updated.",
+    "noteLabel": "Reporter note",
+    "dateLabel": "Reported"
+  },
+  "history": {
+    "messageScan": "Message"
+  }
+}

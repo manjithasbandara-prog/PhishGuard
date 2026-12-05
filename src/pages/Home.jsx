@@ -1,7 +1,8 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { ArrowUpRight, History, Link2, ListChecks, ShieldCheck, Sparkles } from "lucide-react";
-import SearchBar from "../components/SearchBar.jsx";
+import SearchBar, { normalizeUrl } from "../components/SearchBar.jsx";
+import QrScanner from "../components/QrScanner.jsx";
 import { scanUrl } from "../services/api.js";
 
 const featureIcons = [
@@ -29,6 +30,15 @@ export default function Home({ onScanComplete, saveHistory, language, t }) {
     }
   }
 
+  async function handleQrScan(decodedText) {
+    const normalized = normalizeUrl(decodedText);
+    if (!normalized) {
+      setError(t.home.qrInvalid);
+      return;
+    }
+    await handleScan(normalized);
+  }
+
   return (
     <main className="home-page page-wrap">
       <section className="hero">
@@ -37,6 +47,7 @@ export default function Home({ onScanComplete, saveHistory, language, t }) {
         <h1>{t.home.headingFirst}<br /><span>{t.home.headingSecond}</span></h1>
         <p className="hero-copy">{t.home.copy}</p>
         <SearchBar onScan={handleScan} isScanning={isScanning} copy={t.search} />
+        <QrScanner onScan={handleQrScan} disabled={isScanning} t={t} />
         {error ? <p className="scan-error" role="alert">{error}</p> : null}
         {isScanning ? <p className="scan-progress" role="status"><Sparkles size={15} /> {t.home.progress}</p> : null}
         <p className="privacy-note"><span className="privacy-lock">⌑</span> {t.home.privacy} <span className="privacy-separator">·</span> {t.home.privacyNote}</p>
@@ -58,7 +69,7 @@ export default function Home({ onScanComplete, saveHistory, language, t }) {
         </div>
       </section>
       {!saveHistory ? <p className="history-disabled-note">{t.home.historyOff}</p> : null}
-      <footer className="home-footer"><span>PhishGuard</span><span>{t.home.footer}</span></footer>
+      <footer className="home-footer"><span>PhishGuard</span><span>{t.home.footer}</span><Link to="/about">{t.home.aboutLink}</Link></footer>
     </main>
   );
 }
